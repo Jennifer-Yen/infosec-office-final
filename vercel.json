@@ -1,0 +1,9 @@
+{
+  "framework": "vite",
+  "functions": {
+    "api/training.ts": {
+      "includeFiles": "server/data/DataSet.xlsx",
+      "maxDuration": 45
+    }
+  }
+}

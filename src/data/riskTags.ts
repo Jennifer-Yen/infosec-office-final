@@ -1,0 +1,15 @@
+export const TAG_LABELS: Record<string, string> = {
+  access: '門禁與訪客管理',
+  identity: '獨立身分與來源查證',
+  authorization: '授權與核准流程',
+  badge: '識別證保管',
+  documents: '文件保護',
+  retention: '紀錄與保存',
+  displays: '可見資訊保護',
+  qr: 'QR Code 來源查證',
+  usb: '不明 USB 處理',
+  reporting: '通報與移交',
+  credentials: '憑證保護',
+  mfa: '多因素驗證',
+  screen: '離席鎖屏',
+};
