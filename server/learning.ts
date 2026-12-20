@@ -1,14 +1,14 @@
-import { hasSensitiveInput, redactQuestion } from '../src/utils/questionPrivacy';
-export { redactQuestion } from '../src/utils/questionPrivacy';
+import { hasSensitiveInput, redactQuestion } from '../src/utils/questionPrivacy.js';
+export { redactQuestion } from '../src/utils/questionPrivacy.js';
 import { createHash, randomUUID } from 'node:crypto';
 import { GoogleGenAI } from '@google/genai';
-import type { AnswerEvent, ChatTurn, LearningFeedback, LearningReport, LearningStats } from '../src/types/game';
-import type { Database } from './db';
-import { CASE_QUESTIONS, loadMaterials, sourceView, type Material } from './materials';
-import { TAG_LABELS } from '../src/data/riskTags';
-import { AppError, learningData, type LearningData } from './training';
-import { guidedPoints } from './assistantGuidance';
-import { ASSISTANT_PROMPTS, REPORT_ASSISTANT_PROMPTS } from '../src/data/assistantPrompts';
+import type { AnswerEvent, ChatTurn, LearningFeedback, LearningReport, LearningStats } from '../src/types/game.js';
+import type { Database } from './db.js';
+import { CASE_QUESTIONS, loadMaterials, sourceView, type Material } from './materials.js';
+import { TAG_LABELS } from '../src/data/riskTags.js';
+import { AppError, learningData, type LearningData } from './training.js';
+import { guidedPoints } from './assistantGuidance.js';
+import { ASSISTANT_PROMPTS, REPORT_ASSISTANT_PROMPTS } from '../src/data/assistantPrompts.js';
 
 type ReportRow = Pick<LearningReport, keyof LearningReport>;
 

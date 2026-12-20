@@ -1,10 +1,10 @@
 import express, { type Request, type Response } from 'express';
 import { randomBytes } from 'node:crypto';
-import { openDatabase, type Database } from './db';
-import { askQuestion, getReport } from './learning';
-import { importMaterials } from './materials';
-import { importQuestionBank } from './questionBank';
-import { AppError, changeTimer, createPlayer, playerId, readTraining, requestHint, startTraining, submitAnswer, pauseSessionScenes } from './training';
+import { openDatabase, type Database } from './db.js';
+import { askQuestion, getReport } from './learning.js';
+import { importMaterials } from './materials.js';
+import { importQuestionBank } from './questionBank.js';
+import { AppError, changeTimer, createPlayer, playerId, readTraining, requestHint, startTraining, submitAnswer, pauseSessionScenes } from './training.js';
 
 const cookieName = 'infosec_player';
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;

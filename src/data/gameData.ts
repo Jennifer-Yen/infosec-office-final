@@ -1,4 +1,4 @@
-import type { RiskQuestion, Scene } from '../types/game';
+import type { RiskQuestion, Scene } from '../types/game.js';
 
 export const PERSONAL_BACKGROUND_V2 = '/pictures/personal-v2-background.png';
 

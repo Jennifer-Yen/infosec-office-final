@@ -1,9 +1,9 @@
 import { createHash, randomBytes, randomUUID } from 'node:crypto';
-import { SCENES } from '../src/data/gameData';
-import type { AnswerEvent, Training } from '../src/types/game';
-import type { Database, Queryable } from './db';
-import { publicQuestion, type Question } from './questionBank';
-import { anchorScene, sceneElapsedMs, sceneExpired } from './sceneClock';
+import { SCENES } from '../src/data/gameData.js';
+import type { AnswerEvent, Training } from '../src/types/game.js';
+import type { Database, Queryable } from './db.js';
+import { publicQuestion, type Question } from './questionBank.js';
+import { anchorScene, sceneElapsedMs, sceneExpired } from './sceneClock.js';
 
 export class AppError extends Error {
   constructor(public status: number, message: string) { super(message); }

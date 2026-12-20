@@ -2,10 +2,10 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
 import { readSheet } from 'read-excel-file/node';
-import { SCENES } from '../src/data/gameData';
-import { TAG_LABELS } from '../src/data/riskTags';
-import type { RiskQuestion } from '../src/types/game';
-import type { Database } from './db';
+import { SCENES } from '../src/data/gameData.js';
+import { TAG_LABELS } from '../src/data/riskTags.js';
+import type { RiskQuestion } from '../src/types/game.js';
+import type { Database } from './db.js';
 
 export type Question = RiskQuestion & {
   riskTags: string[];

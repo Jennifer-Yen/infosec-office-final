@@ -1,5 +1,5 @@
 // Official-source content checked 2026-11-24; see test-results/proposal-audit-20261124/臺灣官方來源查核.md.
-import type { Material } from './materials';
+import type { Material } from './materials.js';
 
 export const TAIWAN_MATERIALS: Omit<Material, 'reviewStatus'>[] = [
   {

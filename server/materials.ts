@@ -1,8 +1,8 @@
-import type { Source } from '../src/types/game';
-import type { Database } from './db';
-import { TAIWAN_MATERIALS } from './taiwanMaterials';
-import { RETIRED_MATERIAL_IDS } from '../src/data/materialPolicy';
-export { RETIRED_MATERIAL_IDS } from '../src/data/materialPolicy';
+import type { Source } from '../src/types/game.js';
+import type { Database } from './db.js';
+import { TAIWAN_MATERIALS } from './taiwanMaterials.js';
+import { RETIRED_MATERIAL_IDS } from '../src/data/materialPolicy.js';
+export { RETIRED_MATERIAL_IDS } from '../src/data/materialPolicy.js';
 
 export interface Material extends Source {
   kind: 'card' | 'case';

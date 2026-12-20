@@ -1,6 +1,6 @@
 // Discussion notes for the reviewed question bank. Keep quiz answers and grading
 // explanations out of the conversational fallback, including after a wrong answer.
-import { QUESTION_TAIWAN_SOURCES } from './taiwanMaterials';
+import { QUESTION_TAIWAN_SOURCES } from './taiwanMaterials.js';
 type Guide = { sourceId: string; reason: string; next: string; reflect: string; phrase?: string };
 const publicUsb: Guide = {
   sourceId: 'CARD-USB',
