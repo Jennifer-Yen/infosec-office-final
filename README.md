@@ -1,5 +1,8 @@
 # InfoSec.Office 辦公室逃脫
 
+[正式網站](https://infosec-office-final.vercel.app/) · [三分鐘專案介紹](https://youtu.be/p7rNWw3iMUQ) · [正式站操作 Demo](https://youtu.be/p3oOuj-UHm0)
+
+
 生成式 AI 課程期末專案。三個場景共十題，支援匿名訓練、重試、日誌、教材追問及結案案例。
 
 ## 本機執行

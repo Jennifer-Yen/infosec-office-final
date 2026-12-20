@@ -57,9 +57,15 @@ export const HomePage: React.FC<HomePageProps> = ({ onStart, onResume }) => {
           InfoSec<span className="text-indigo-600">.</span>Office
         </h1>
         
-        <p className="text-xl md:text-2xl text-slate-500 mb-12 max-w-2xl mx-auto leading-relaxed font-ui font-medium">
+        <p className="text-xl md:text-2xl text-slate-500 mb-4 max-w-2xl mx-auto leading-relaxed font-ui font-medium">
           辦公室隱藏著許多不為人知的資安陷阱。你有信心能找出所有的漏洞，並成為合格的資安守護者嗎？
         </p>
+
+        <a href="https://youtu.be/p7rNWw3iMUQ" target="_blank" rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 mb-8 font-semibold text-indigo-700 underline underline-offset-4 hover:text-indigo-900">
+          <Play aria-hidden="true" className="h-4 w-4" />
+          觀看三分鐘專案介紹（YouTube）
+        </a>
 
         <form onSubmit={submit} className="mx-auto max-w-sm flex flex-col gap-4 items-center">
           <div className="w-full text-left">
